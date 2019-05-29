@@ -1,0 +1,2 @@
+通过Wine!
+安装Wine之后，再安装L脚本语言的windows安装包即可
